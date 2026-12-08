@@ -1,0 +1,24 @@
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Python cache & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Experiment outputs (adjust if you want specific result files tracked)
+results_v4/
+
+# Environment variables & secrets
+.env
+.env.*
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db

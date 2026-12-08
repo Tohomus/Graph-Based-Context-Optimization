@@ -1,0 +1,15 @@
+datasets
+sentence-transformers
+scikit-learn
+networkx
+pandas
+numpy
+requests
+joblib
+tqdm
+matplotlib
+ipykernel
+ipywidgets
+langchain-core
+langchain-ollama
+langgraph
